@@ -13,7 +13,7 @@ import django.db.models.deletion
 
 class Migration(migrations.Migration):
 
-    replaces = [('easyaudit', '0004_auto_20170620_1354'), ('easyaudit', '0005_auto_20170713_1155'), ('easyaudit', '0006_auto_20171018_1242'), ('easyaudit', '0007_auto_20180105_0838'), ('easyaudit', '0008_auto_20180220_1908'), ('easyaudit', '0009_auto_20180314_2225'), ('easyaudit', '0010_repr_text'), ('easyaudit', '0011_auto_20181101_1339'), ('easyaudit', '0012_auto_20181018_0012'), ('easyaudit', '0013_auto_20190723_0126'), ('easyaudit', '0014_auto_20200513_0008'), ('easyaudit', '0015_auto_20201019_1217'), ('easyaudit', '0016_alter_crudevent_event_type'), ('easyaudit', '0017_alter_requestevent_datetime'), ('easyaudit', '0018_rename_crudevent_object_id_content_type_index'), ('easyaudit', '0019_alter_crudevent_changed_fields_and_more')]
+    replaces = [('easyaudit', '0004_auto_20170620_1354'), ('easyaudit', '0005_auto_20170713_1155'), ('easyaudit', '0006_auto_20171018_1242'), ('easyaudit', '0007_auto_20180105_0838'), ('easyaudit', '0008_auto_20180220_1908'), ('easyaudit', '0009_auto_20180314_2225'), ('easyaudit', '0010_repr_text'), ('easyaudit', '0011_auto_20181101_1339'), ('easyaudit', '0012_auto_20181018_0012'), ('easyaudit', '0013_auto_20190723_0126'), ('easyaudit', '0014_auto_20200513_0008'), ('easyaudit', '0015_auto_20201019_1217'), ('easyaudit', '0016_alter_crudevent_event_type'), ('easyaudit', '0017_alter_requestevent_datetime'), ('easyaudit', '0018_rename_crudevent_object_id_content_type_index')]
 
     dependencies = [
         ('contenttypes', '0002_remove_content_type_name'),
@@ -218,45 +218,5 @@ class Migration(migrations.Migration):
             model_name='requestevent',
             name='datetime',
             field=models.DateTimeField(auto_now_add=True, db_index=True, verbose_name='Date time'),
-        ),
-        migrations.AlterField(
-            model_name='crudevent',
-            name='changed_fields',
-            field=models.TextField(blank=True, default='', verbose_name='Changed fields'),
-        ),
-        migrations.AlterField(
-            model_name='crudevent',
-            name='object_json_repr',
-            field=models.TextField(blank=True, default='', verbose_name='Object JSON representation'),
-        ),
-        migrations.AlterField(
-            model_name='crudevent',
-            name='object_repr',
-            field=models.TextField(blank=True, default='', verbose_name='Object representation'),
-        ),
-        migrations.AlterField(
-            model_name='crudevent',
-            name='user_pk_as_string',
-            field=models.CharField(blank=True, default='', help_text='String version of the user pk', max_length=255, verbose_name='User PK as string'),
-        ),
-        migrations.AlterField(
-            model_name='loginevent',
-            name='remote_ip',
-            field=models.CharField(db_index=True, default='', max_length=50, verbose_name='Remote IP'),
-        ),
-        migrations.AlterField(
-            model_name='loginevent',
-            name='username',
-            field=models.CharField(blank=True, default='', max_length=255, verbose_name='Username'),
-        ),
-        migrations.AlterField(
-            model_name='requestevent',
-            name='query_string',
-            field=models.TextField(default='', verbose_name='Query string'),
-        ),
-        migrations.AlterField(
-            model_name='requestevent',
-            name='remote_ip',
-            field=models.CharField(db_index=True, default='', max_length=50, verbose_name='Remote IP'),
         ),
     ]
